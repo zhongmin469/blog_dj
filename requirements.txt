@@ -47,7 +47,7 @@ monotonic==1.5
 more-itertools==7.2.0
 mysqlclient==1.4.4
 numpy==1.17.1
-opencv-python==4.5.1.48
+opencv-python==4.8.1.78
 openpyxl==3.0.0
 pandas==0.25.1
 pandasql==0.7.3
